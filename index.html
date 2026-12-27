@@ -1,7 +1,4 @@
-Used tool: exit_plan_mode
-Ran remove privacy_policy_site folder
-
-Removed `play_store_assets\privacy_policy_site\` from your project (`Exists after delete: False`). Here is the full single-file `index.html` code (remember to replace `support@asbdanja.com` with your real email before publishing):
+Here is the streamlined, **light-theme-only** `index.html` (zero JavaScript, no dark mode, no fluff—just the clean Scanner Studio UI and the exact disclosures Google Play Console requires). Remember to replace `support@asbdanja.com` with your real email before hosting:
 
 ```html
 <!DOCTYPE html>
@@ -9,10 +6,9 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Privacy Policy and Terms of Service for Scanner: PDF Maker & AI Studio (com.asbdanja.docscanner)." />
+  <meta name="description" content="Privacy Policy for Scanner: PDF Maker & AI Studio (com.asbdanja.docscanner)." />
   <title>Privacy Policy — Scanner: PDF Maker &amp; AI Studio</title>
   <style>
-    /* ── StudioColors Design System (Light default, Dark via [data-theme="dark"]) ── */
     :root {
       --bg: #F5F7FB;
       --surface: #FFFFFF;
@@ -20,7 +16,6 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       --muted: #52617C;
       --border: #DCE3F0;
       --navy: #172750;
-      --navy-mid: #253B72;
       --navy-grid: rgba(120, 155, 235, 0.14);
       --blue: #2E4F9E;
       --blue-tint: #E8EEFF;
@@ -29,34 +24,6 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       --purple: #533579;
       --green: #23624F;
       --green-tint: #E6F4EF;
-      --header-bg: rgba(245, 247, 251, 0.88);
-      --shadow-card: 0 2px 10px rgba(23, 39, 80, 0.04);
-      --shadow-hero: 0 18px 40px rgba(23, 39, 80, 0.16);
-      --radius-card: 16px;
-      --radius-hero: 24px;
-      --radius-btn: 14px;
-      --radius-pill: 999px;
-    }
-
-    [data-theme="dark"] {
-      --bg: #0E1525;
-      --surface: #162038;
-      --ink: #F1F5FF;
-      --muted: #9FB0D0;
-      --border: #283757;
-      --navy: #233B78;
-      --navy-mid: #2D4A92;
-      --navy-grid: rgba(139, 176, 255, 0.14);
-      --blue: #8BB0FF;
-      --blue-tint: #1F2F54;
-      --lavender: #231B36;
-      --purple-tint: #342552;
-      --purple: #D2B8FF;
-      --green: #6EE7B7;
-      --green-tint: #133329;
-      --header-bg: rgba(14, 21, 37, 0.88);
-      --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.22);
-      --shadow-hero: 0 18px 42px rgba(0, 0, 0, 0.38);
     }
 
     * {
@@ -65,18 +32,12 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 88px;
-    }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     a {
@@ -91,19 +52,19 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
 
     .container {
       width: 100%;
-      max-width: 1080px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* ── Sticky Top Header ── */
+    /* ── Header ── */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 50;
-      background: var(--header-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      z-index: 20;
+      background: rgba(245, 247, 251, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
 
@@ -111,41 +72,29 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      min-height: 68px;
+      min-height: 64px;
+      gap: 12px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
-      color: var(--ink);
-      text-decoration: none;
+      gap: 11px;
       font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.01em;
-    }
-
-    .brand:hover {
-      text-decoration: none;
+      font-size: 1.02rem;
+      color: var(--ink);
     }
 
     .icon-tile {
-      width: 40px;
-      height: 40px;
-      border-radius: 11px;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
       background: var(--blue-tint);
       color: var(--blue);
-    }
-
-    .icon-tile.sm {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
     }
 
     .icon-tile.purple {
@@ -158,78 +107,32 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       color: var(--green);
     }
 
-    .nav-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 8px 12px;
-      border-radius: 10px;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .nav-links a:hover {
-      background: var(--blue-tint);
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    .theme-btn {
+    .pill {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 6px;
-      height: 38px;
-      padding: 0 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--blue-tint);
+      color: var(--blue);
     }
 
-    .theme-btn:hover {
-      border-color: var(--blue);
-    }
-
-    /* ── Navy Hero Card (Blueprint Grid) ── */
+    /* ── Navy Hero ── */
     .hero-wrap {
-      padding: 28px 0 24px;
+      padding: 26px 0 20px;
     }
 
     .hero {
-      position: relative;
-      overflow: hidden;
       background-color: var(--navy);
       background-image:
         linear-gradient(to right, var(--navy-grid) 1px, transparent 1px),
         linear-gradient(to bottom, var(--navy-grid) 1px, transparent 1px);
-      background-size: 36px 36px;
+      background-size: 34px 34px;
       color: #FFFFFF;
-      border-radius: var(--radius-hero);
-      padding: 40px 36px;
-      box-shadow: var(--shadow-hero);
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 720px;
+      border-radius: 22px;
+      padding: 34px 30px;
+      box-shadow: 0 14px 34px rgba(23, 39, 80, 0.14);
     }
 
     .eyebrow {
@@ -239,23 +142,22 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: #CAD6FF;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .hero h1 {
-      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
       font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.025em;
-      margin-bottom: 12px;
-      color: #FFFFFF;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
     }
 
     .hero p {
-      font-size: 1.03rem;
+      font-size: 0.98rem;
       color: #DBE4FF;
-      max-width: 640px;
-      margin-bottom: 20px;
+      max-width: 620px;
+      margin-bottom: 16px;
     }
 
     .hero-meta {
@@ -263,140 +165,33 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       flex-wrap: wrap;
       align-items: center;
       gap: 10px;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: #CAD6FF;
-      margin-bottom: 18px;
     }
 
     .hero-meta code {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.13);
       color: #FFFFFF;
-      padding: 3px 9px;
-      border-radius: 7px;
+      padding: 2px 8px;
+      border-radius: 6px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
 
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 13px;
-      border-radius: var(--radius-pill);
-      font-size: 0.78rem;
-      font-weight: 700;
-      background: var(--blue-tint);
-      color: var(--blue);
-    }
-
-    .pill.hero-pill {
-      background: rgba(255, 255, 255, 0.14);
-      color: #E8EEFF;
-      border: 1px solid rgba(220, 230, 255, 0.24);
-    }
-
-    .pill.purple {
-      background: var(--purple-tint);
-      color: var(--purple);
-    }
-
-    .pill.green {
-      background: var(--green-tint);
-      color: var(--green);
-    }
-
-    /* ── Main Layout ── */
-    .layout {
-      display: grid;
-      grid-template-columns: 248px minmax(0, 1fr);
-      gap: 24px;
-      align-items: start;
-      padding-bottom: 56px;
-    }
-
-    /* ── Sidebar TOC ── */
-    .sidebar {
-      position: sticky;
-      top: 90px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-card);
-      padding: 18px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .sidebar-title {
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 12px;
-      padding: 0 8px;
-    }
-
-    .toc {
-      list-style: none;
+    /* ── Policy Cards ── */
+    main {
       display: flex;
       flex-direction: column;
-      gap: 2px;
-    }
-
-    .toc a {
-      display: block;
-      padding: 7px 10px;
-      border-radius: 9px;
-      color: var(--muted);
-      font-size: 0.87rem;
-      font-weight: 500;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .toc a:hover {
-      background: var(--blue-tint);
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    .toc-divider {
-      height: 1px;
-      background: var(--border);
-      margin: 10px 8px;
-    }
-
-    /* ── Content Column ── */
-    .content {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .section-heading {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: var(--ink);
-      letter-spacing: -0.015em;
-      margin-top: 4px;
-    }
-
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      gap: 16px;
+      padding-bottom: 48px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-card);
+      border-radius: 16px;
       padding: 22px;
-      box-shadow: var(--shadow-card);
+      box-shadow: 0 2px 8px rgba(23, 39, 80, 0.035);
     }
 
     .card.lavender {
@@ -404,117 +199,46 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       border-color: var(--purple-tint);
     }
 
-    .summary-card {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      padding: 18px;
-    }
-
-    .summary-card h3 {
-      font-size: 0.96rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-      color: var(--ink);
-    }
-
-    .summary-card p {
-      font-size: 0.87rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .policy-card-header {
+    .card-header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
-    .policy-card-header h2 {
-      font-size: 1.15rem;
+    .card-header h2 {
+      font-size: 1.08rem;
       font-weight: 800;
       color: var(--ink);
       letter-spacing: -0.01em;
     }
 
-    .policy-card p {
+    .card p {
       color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 12px;
+      font-size: 0.94rem;
+      margin-bottom: 10px;
     }
 
-    .policy-card p:last-child {
+    .card p:last-child {
       margin-bottom: 0;
     }
 
-    .policy-card ul {
-      padding-left: 20px;
+    .card ul {
+      padding-left: 19px;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 7px;
+      margin-bottom: 10px;
     }
 
-    .policy-card li strong {
+    .card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .card li strong {
       color: var(--ink);
-    }
-
-    .notice {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      background: var(--blue-tint);
-      border-radius: var(--radius-btn);
-      padding: 14px 16px;
-      font-size: 0.89rem;
-      color: var(--ink);
-      margin-top: 10px;
-    }
-
-    .notice.green {
-      background: var(--green-tint);
-    }
-
-    .notice.purple {
-      background: var(--purple-tint);
-    }
-
-    .perm-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 6px;
-      font-size: 0.9rem;
-    }
-
-    .perm-table th,
-    .perm-table td {
-      text-align: left;
-      padding: 12px 10px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    .perm-table th {
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-    }
-
-    .perm-table tr:last-child td {
-      border-bottom: none;
-    }
-
-    .perm-table td strong {
-      color: var(--ink);
-    }
-
-    .perm-table td {
-      color: var(--muted);
     }
 
     .contact-box {
@@ -522,22 +246,21 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: var(--radius-btn);
-      padding: 18px;
-      margin-top: 10px;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 12px;
     }
 
-    .contact-meta strong {
+    .contact-box strong {
       display: block;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--ink);
-      margin-bottom: 2px;
     }
 
-    .contact-meta span {
+    .contact-box span {
       font-size: 0.86rem;
       color: var(--muted);
     }
@@ -545,14 +268,12 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
     .btn-primary {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 12px 18px;
-      border-radius: var(--radius-btn);
+      padding: 11px 18px;
+      border-radius: 12px;
       background: var(--navy);
       color: #FFFFFF;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 700;
-      transition: opacity 0.15s ease;
     }
 
     .btn-primary:hover {
@@ -564,84 +285,30 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
     .footer {
       border-top: 1px solid var(--border);
       background: var(--surface);
-      padding: 26px 0;
+      padding: 22px 0;
+      text-align: center;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
 
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 880px) {
-      .layout {
-        grid-template-columns: 1fr;
-      }
-
-      .sidebar {
-        position: static;
-      }
-
-      .toc {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 6px;
-      }
-
-      .toc a {
-        background: var(--bg);
-        border: 1px solid var(--border);
-        font-size: 0.82rem;
-      }
-
-      .toc-divider {
-        display: none;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .nav-links {
-        display: none;
-      }
-
+    @media (max-width: 600px) {
       .hero {
-        padding: 30px 22px;
-      }
-
-      .summary-grid {
-        grid-template-columns: 1fr;
+        padding: 26px 20px;
       }
 
       .card {
         padding: 18px;
-      }
-
-      .perm-table th:first-child,
-      .perm-table td:first-child {
-        width: 34%;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- ── Header ── -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#overview">
+      <div class="brand">
         <span class="icon-tile" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 8V6a2 2 0 0 1 2-2h2" />
             <path d="M16 4h2a2 2 0 0 1 2 2v2" />
             <path d="M20 16v2a2 2 0 0 1-2 2h-2" />
@@ -650,440 +317,162 @@ Removed `play_store_assets\privacy_policy_site\` from your project (`Exists afte
           </svg>
         </span>
         <span>Scanner Studio</span>
-      </a>
-
-      <div class="nav-group">
-        <nav aria-label="Primary navigation">
-          <ul class="nav-links">
-            <li><a href="#overview">Overview</a></li>
-            <li><a href="#policy">Privacy Policy</a></li>
-            <li><a href="#terms">Terms</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle color theme">
-          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
-          </svg>
-          <span id="themeLabel">Dark</span>
-        </button>
       </div>
+      <span class="pill">Privacy Policy</span>
     </div>
   </header>
 
-  <!-- ── Hero ── -->
-  <section class="hero-wrap" id="overview">
+  <section class="hero-wrap">
     <div class="container">
       <div class="hero">
-        <div class="hero-content">
-          <span class="eyebrow">Privacy &amp; Transparency</span>
-          <h1>Privacy Policy</h1>
-          <p>
-            How <strong>Scanner: PDF Maker &amp; AI Studio</strong> handles your documents, camera scans, QR readings,
-            translations, and optional AI summaries—designed around private on-device storage first.
-          </p>
-          <div class="hero-meta">
-            <span>Last updated: <strong>December 27, 2026</strong></span>
-            <span>&middot;</span>
-            <span>Package: <code>com.asbdanja.docscanner</code></span>
-          </div>
-          <div class="pill-row">
-            <span class="pill hero-pill">Private Local Storage</span>
-            <span class="pill hero-pill">On-Device OCR, QR &amp; Translation</span>
-            <span class="pill hero-pill">No Account Required</span>
-          </div>
+        <span class="eyebrow">Privacy Policy</span>
+        <h1>Scanner: PDF Maker &amp; AI Studio</h1>
+        <p>
+          Your privacy matters. This policy explains what data the app accesses, how it is processed,
+          and how you stay in control of your documents.
+        </p>
+        <div class="hero-meta">
+          <span>Effective Date: <strong>December 27, 2026</strong></span>
+          <span>&middot;</span>
+          <span>Package: <code>com.asbdanja.docscanner</code></span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── Main Content ── -->
-  <main class="container layout">
-    <!-- Sticky Sidebar -->
-    <aside class="sidebar" aria-label="On this page">
-      <div class="sidebar-title">On this page</div>
-      <ul class="toc">
-        <li><a href="#summary">At a glance</a></li>
-        <li><a href="#policy">1. Data &amp; Local Storage</a></li>
-        <li><a href="#permissions">2. Permissions</a></li>
-        <li><a href="#on-device">3. On-Device ML Kit</a></li>
-        <li><a href="#ai">4. AI Summarization</a></li>
-        <li><a href="#services">5. Ads, Billing &amp; Diagnostics</a></li>
-        <li><a href="#retention">6. Retention &amp; Deletion</a></li>
-        <li><a href="#children">7. Children's Privacy</a></li>
-        <li><a href="#changes">8. Policy Updates</a></li>
-        <li><a href="#contact">9. Contact Us</a></li>
-        <li class="toc-divider" aria-hidden="true"></li>
-        <li><a href="#terms">Terms of Service</a></li>
+  <main class="container">
+    <!-- 1. Local Storage -->
+    <article class="card">
+      <div class="card-header">
+        <span class="icon-tile green" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </span>
+        <h2>1. Local Document Storage</h2>
+      </div>
+      <p>
+        Scanner: PDF Maker &amp; AI Studio does not require account registration or sign-in. All scanned
+        documents, edited PDFs, and converted files are stored privately on your device and are never
+        uploaded automatically to our servers.
+      </p>
+    </article>
+
+    <!-- 2. Permissions -->
+    <article class="card">
+      <div class="card-header">
+        <span class="icon-tile" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+            <circle cx="12" cy="13" r="4" />
+          </svg>
+        </span>
+        <h2>2. Permissions We Use</h2>
+      </div>
+      <ul>
+        <li><strong>Camera:</strong> Used only when you scan documents, capture photos for OCR, or scan QR codes.</li>
+        <li><strong>Photos &amp; Files:</strong> Used only to open images, PDFs, Word, or PowerPoint files that you choose to import.</li>
+        <li><strong>Internet:</strong> Used to display ads on the free plan, verify Google Play subscriptions, download translation language packs, send optional AI summaries, and report anonymous crashes.</li>
       </ul>
-    </aside>
+    </article>
 
-    <!-- Policy Sections -->
-    <div class="content">
-      <!-- At a Glance Summary -->
-      <section id="summary">
-        <h2 class="section-heading" style="margin-bottom: 12px;">Privacy at a glance</h2>
-        <div class="summary-grid">
-          <div class="card summary-card">
-            <span class="icon-tile green" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                <path d="M9 12l2 2 4-4" />
-              </svg>
-            </span>
-            <div>
-              <h3>Private Local Vault</h3>
-              <p>Scans, edited PDFs, and converted Office files stay privately on your device inside My Documents.</p>
-            </div>
-          </div>
+    <!-- 3. On-Device & AI Processing -->
+    <article class="card lavender">
+      <div class="card-header">
+        <span class="icon-tile purple" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="8" y1="13" x2="16" y2="13" />
+            <line x1="8" y1="17" x2="14" y2="17" />
+          </svg>
+        </span>
+        <h2>3. On-Device Processing &amp; Optional AI</h2>
+      </div>
+      <ul>
+        <li><strong>On-Device OCR, QR &amp; Translation:</strong> Text extraction, QR/barcode scanning, and 50+ language translation run directly on your device using Google ML Kit.</li>
+        <li><strong>AI Summarizer (Optional):</strong> Only when you tap <em>Generate Summary</em> is the submitted text sent securely over HTTPS to the Google Gemini API to return your summary and key points.</li>
+      </ul>
+    </article>
 
-          <div class="card summary-card">
-            <span class="icon-tile" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="4" width="16" height="16" rx="2" />
-                <rect x="9" y="9" width="6" height="6" />
-              </svg>
-            </span>
-            <div>
-              <h3>On-Device Processing</h3>
-              <p>OCR text extraction, QR/barcode reading, and 50+ language translation run directly on your phone.</p>
-            </div>
-          </div>
+    <!-- 4. Ads, Billing & Crash Reports -->
+    <article class="card">
+      <div class="card-header">
+        <span class="icon-tile" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="2" />
+            <line x1="2" y1="10" x2="22" y2="10" />
+          </svg>
+        </span>
+        <h2>4. Advertising, Subscriptions &amp; Diagnostics</h2>
+      </div>
+      <ul>
+        <li><strong>Google AdMob:</strong> Free users see banner and interstitial ads. AdMob may use the Android Advertising ID and device signals to serve ads. You can opt out of personalized ads in your device's Google Ads settings, or upgrade to Premium for an ad-free experience.</li>
+        <li><strong>Google Play Billing:</strong> Monthly and Yearly subscriptions are processed securely by Google Play. We never receive or store your payment card details.</li>
+        <li><strong>Firebase Crashlytics &amp; Analytics:</strong> Collects anonymous crash logs and basic diagnostics to fix bugs and improve reliability.</li>
+      </ul>
+      <p>
+        Third-party privacy policies:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> &middot;
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob</a> &middot;
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase</a>
+      </p>
+    </article>
 
-          <div class="card summary-card lavender">
-            <span class="icon-tile purple" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="8" y1="13" x2="16" y2="13" />
-                <line x1="8" y1="17" x2="13" y2="17" />
-              </svg>
-            </span>
-            <div>
-              <h3>Explicit-Only AI</h3>
-              <p>Document text is sent to Google Gemini API only when you tap Generate Summary.</p>
-            </div>
-          </div>
+    <!-- 5. Data Deletion & Children -->
+    <article class="card">
+      <div class="card-header">
+        <span class="icon-tile green" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+            <path d="M10 11v6" />
+            <path d="M14 11v6" />
+          </svg>
+        </span>
+        <h2>5. Data Control, Deletion &amp; Children's Privacy</h2>
+      </div>
+      <ul>
+        <li><strong>Delete Your Data:</strong> Delete individual files inside the app anytime, or uninstall the app to permanently remove all local files from your device.</li>
+        <li><strong>Subscriptions:</strong> Cancel or manage subscriptions anytime in Google Play Store under <em>Payments &amp; subscriptions</em>.</li>
+        <li><strong>Children's Privacy:</strong> This app is not directed to children under 13, and we do not knowingly collect personal information from children.</li>
+      </ul>
+    </article>
 
-          <div class="card summary-card">
-            <span class="icon-tile" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="5" width="20" height="14" rx="2" />
-                <line x1="2" y1="10" x2="22" y2="10" />
-              </svg>
-            </span>
-            <div>
-              <h3>Secure Billing &amp; Ads</h3>
-              <p>Subscriptions run through Google Play Billing. We never see your payment card details.</p>
-            </div>
-          </div>
+    <!-- 6. Updates & Contact -->
+    <article class="card">
+      <div class="card-header">
+        <span class="icon-tile" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </span>
+        <h2>6. Policy Updates &amp; Contact</h2>
+      </div>
+      <p>
+        We may update this Privacy Policy as features evolve. Any changes will be reflected by updating
+        the effective date at the top of this page.
+      </p>
+      <div class="contact-box">
+        <div>
+          <strong>Developer Support</strong>
+          <span>support@asbdanja.com</span>
         </div>
-      </section>
-
-      <!-- Section 1 -->
-      <article class="card policy-card" id="policy">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
-            </svg>
-          </span>
-          <h2>1. Information We Collect &amp; Local Storage</h2>
-        </div>
-        <p>
-          <strong>Scanner: PDF Maker &amp; AI Studio</strong> (also labeled <em>Scanner Studio</em> on your device)
-          does not require you to create an account, sign in, or provide your name, address, or phone number.
-        </p>
-        <ul>
-          <li><strong>App-Private Documents:</strong> Files you scan, convert (Image, Word/DOCX, PowerPoint/PPTX to PDF), edit, merge, or compress are stored locally inside the app's private storage (<em>My Documents</em>). They are never automatically uploaded to our servers.</li>
-          <li><strong>Temporary Cache Files:</strong> Cropped OCR regions, camera captures, and document preview renders are stored temporarily in your device's cache directory and can be cleared anytime from <em>Settings &rarr; Clear temporary cache</em>.</li>
-          <li><strong>Preferences:</strong> Basic settings such as your selected Light/Dark/System theme, onboarding status, and subscription entitlement flag are saved locally via Android DataStore.</li>
-        </ul>
-      </article>
-
-      <!-- Section 2 -->
-      <article class="card policy-card" id="permissions">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
-              <circle cx="12" cy="13" r="4" />
-            </svg>
-          </span>
-          <h2>2. Device Permissions &amp; Why We Need Them</h2>
-        </div>
-        <p>We request only the minimum Android permissions needed for features you choose to use:</p>
-        <table class="perm-table">
-          <thead>
-            <tr>
-              <th>Permission</th>
-              <th>Purpose</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Camera</strong><br /><span style="font-size:0.8rem;">CAMERA</span></td>
-              <td>Used only when you open the Document Scanner, live QR Code &amp; Barcode Scanner, or choose <em>Take Photo</em> in OCR.</td>
-            </tr>
-            <tr>
-              <td><strong>Photos &amp; Files</strong><br /><span style="font-size:0.8rem;">READ_MEDIA_IMAGES / Storage</span></td>
-              <td>Used solely to import images, PDFs, Word (DOCX), or PowerPoint (PPTX) files that you explicitly pick from Gallery or File Manager.</td>
-            </tr>
-            <tr>
-              <td><strong>Internet &amp; Network State</strong><br /><span style="font-size:0.8rem;">INTERNET / ACCESS_NETWORK_STATE</span></td>
-              <td>Required to download offline ML Kit translation packs, run optional AI summarization, load ads (free tier), verify Google Play subscriptions, and send anonymous crash diagnostics.</td>
-            </tr>
-          </tbody>
-        </table>
-      </article>
-
-      <!-- Section 3 -->
-      <article class="card policy-card" id="on-device">
-        <div class="policy-card-header">
-          <span class="icon-tile sm green" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10" />
-              <line x1="2" y1="12" x2="22" y2="12" />
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-            </svg>
-          </span>
-          <h2>3. On-Device Processing (OCR, QR &amp; Translation)</h2>
-        </div>
-        <ul>
-          <li><strong>OCR Text Recognition:</strong> Powered by Google ML Kit Text Recognition running directly on your device. Images you crop and extract text from remain local.</li>
-          <li><strong>QR Code &amp; Barcode Scanning:</strong> Powered by Google ML Kit Barcode Scanning running directly on your device. Scanned values (such as URLs or Wi-Fi details) are only opened, copied, or shared when you tap an action button.</li>
-          <li><strong>50+ Language Translation:</strong> Powered by Google ML Kit On-Device Translation. After a language pack is downloaded once from Google, translations execute locally offline without sending your text to remote servers.</li>
-        </ul>
-      </article>
-
-      <!-- Section 4 -->
-      <article class="card policy-card lavender" id="ai">
-        <div class="policy-card-header">
-          <span class="icon-tile sm purple" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-              <polyline points="14 2 14 8 20 8" />
-              <line x1="8" y1="13" x2="16" y2="13" />
-              <line x1="8" y1="17" x2="14" y2="17" />
-            </svg>
-          </span>
-          <h2>4. AI Document Summarization (Google Gemini API)</h2>
-        </div>
-        <p>
-          The optional <strong>AI Summarizer</strong> feature uses the <strong>Google Gemini API</strong> to generate
-          concise summaries and numbered key points from text you submit.
-        </p>
-        <div class="notice purple">
-          <div>
-            <strong>Explicit user action only:</strong> Your text is transmitted securely over HTTPS to Google's Gemini
-            API <em>only</em> when you explicitly tap <strong>Generate Summary</strong>. We do not scan, store, or upload
-            your saved documents in the background. Please avoid submitting highly sensitive personal, legal, or
-            financial secrets unless you are comfortable processing them with Google's AI service.
-          </div>
-        </div>
-      </article>
-
-      <!-- Section 5 -->
-      <article class="card policy-card" id="services">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="5" width="20" height="14" rx="2" />
-              <line x1="2" y1="10" x2="22" y2="10" />
-            </svg>
-          </span>
-          <h2>5. Advertising, Subscriptions &amp; Diagnostics</h2>
-        </div>
-        <p>
-          To offer core scanning, OCR, QR, PDF, and translation tools for free while maintaining app stability,
-          the app integrates the following trusted Google services:
-        </p>
-        <ul>
-          <li>
-            <strong>Google AdMob (Free Tier Only):</strong> Banner and interstitial ads are shown to non-Premium users.
-            AdMob may use device identifiers (such as the Android Advertising ID), IP address, and basic interaction
-            signals to serve and measure ads. You can reset or opt out of personalized ads in your phone's
-            <em>Settings &rarr; Google &rarr; Ads</em>. Premium subscribers see zero ads.
-          </li>
-          <li>
-            <strong>Google Play Billing:</strong> Monthly and Yearly <em>Scanner Studio Premium</em> subscriptions are
-            processed securely by Google Play. We receive only purchase status/tokens required to unlock Premium
-            features and never access your credit card or banking details.
-          </li>
-          <li>
-            <strong>Firebase Crashlytics, Analytics &amp; Remote Config:</strong> Collects anonymous crash reports,
-            non-identifying app usage metrics, and remote promotional configuration (such as discount labels) to fix
-            bugs and improve performance.
-          </li>
-        </ul>
-        <p style="margin-top: 8px;">Learn more about how Google handles data across these services:</p>
-        <ul>
-          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
-          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy Information</a></li>
-          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a></li>
-          <li><a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a></li>
-        </ul>
-      </article>
-
-      <!-- Section 6 -->
-      <article class="card policy-card" id="retention">
-        <div class="policy-card-header">
-          <span class="icon-tile sm green" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="3 6 5 6 21 6" />
-              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
-              <path d="M10 11v6" />
-              <path d="M14 11v6" />
-              <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
-            </svg>
-          </span>
-          <h2>6. Data Retention &amp; Deletion</h2>
-        </div>
-        <p>Because your files are stored locally on your device, you stay in full control:</p>
-        <ul>
-          <li><strong>Delete individual files:</strong> Open <em>My Documents</em>, select a document, and tap Delete.</li>
-          <li><strong>Clear temporary cache:</strong> Open <em>Settings &rarr; Clear temporary cache</em> to remove preview and processing files without deleting your saved documents.</li>
-          <li><strong>Delete everything:</strong> Uninstalling the app permanently removes all app-private documents, OCR history, and local preferences from your device.</li>
-          <li><strong>Cancel subscriptions:</strong> Manage or cancel your Monthly or Yearly plan anytime in the Google Play Store under <em>Payments &amp; subscriptions</em>.</li>
-        </ul>
-        <div class="notice green">
-          <div>
-            We do not maintain user accounts or cloud document backups. If you uninstall the app or clear its app data
-            in Android settings, we cannot recover deleted local files.
-          </div>
-        </div>
-      </article>
-
-      <!-- Section 7 -->
-      <article class="card policy-card" id="children">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-            </svg>
-          </span>
-          <h2>7. Children's Privacy</h2>
-        </div>
-        <p>
-          Scanner: PDF Maker &amp; AI Studio is intended for a general audience and is not directed to children under
-          13 years of age (or the applicable minimum age in your region). We do not knowingly collect personal
-          information from children. If you believe a child has submitted personal data through an external service
-          within the app, please contact us so we can address it promptly.
-        </p>
-      </article>
-
-      <!-- Section 8 -->
-      <article class="card policy-card" id="changes">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="23 4 23 10 17 10" />
-              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
-            </svg>
-          </span>
-          <h2>8. Changes to This Privacy Policy</h2>
-        </div>
-        <p>
-          We may update this Privacy Policy as we add new features or adapt to legal and Google Play requirements.
-          When changes are made, the <strong>Last updated</strong> date at the top of this page will be revised.
-          Continued use of the app after updates constitutes acceptance of the revised policy.
-        </p>
-      </article>
-
-      <!-- Section 9: Contact -->
-      <article class="card policy-card" id="contact">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-          </span>
-          <h2>9. Contact Us</h2>
-        </div>
-        <p>
-          If you have questions, privacy requests, or feedback about Scanner: PDF Maker &amp; AI Studio, please reach
-          out directly:
-        </p>
-        <div class="contact-box">
-          <div class="contact-meta">
-            <strong>Developer Support</strong>
-            <span>support@asbdanja.com &middot; Package: com.asbdanja.docscanner</span>
-          </div>
-          <a class="btn-primary" href="mailto:support@asbdanja.com?subject=Privacy%20Inquiry%20-%20Scanner%20Studio">
-            Email Support
-          </a>
-        </div>
-      </article>
-
-      <!-- Terms of Service -->
-      <article class="card policy-card" id="terms">
-        <div class="policy-card-header">
-          <span class="icon-tile sm" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-              <polyline points="14 2 14 8 20 8" />
-              <line x1="9" y1="15" x2="15" y2="15" />
-            </svg>
-          </span>
-          <h2>Terms of Service</h2>
-        </div>
-        <ul>
-          <li><strong>Permitted Use:</strong> You agree to use Scanner Studio only for lawful document scanning, QR reading, conversion, editing, translation, and summarization.</li>
-          <li><strong>Your Documents:</strong> You retain full ownership of all documents you scan, import, or create. Deleting the app removes app-private files stored in <em>My Documents</em>.</li>
-          <li><strong>Subscriptions:</strong> Monthly and Yearly Premium plans renew automatically unless cancelled at least 24 hours before the end of the current period in Google Play Store.</li>
-          <li><strong>AI &amp; OCR Accuracy:</strong> Automated OCR, translations, and AI summaries may contain errors. Always review important legal, medical, or financial documents before relying on or sharing them.</li>
-        </ul>
-      </article>
-    </div>
+        <a class="btn-primary" href="mailto:support@asbdanja.com?subject=Privacy%20Policy%20-%20Scanner%20Studio">
+          Contact Us
+        </a>
+      </div>
+    </article>
   </main>
 
-  <!-- ── Footer ── -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>&copy; 2026 Scanner: PDF Maker &amp; AI Studio. All rights reserved.</div>
-      <div class="footer-links">
-        <a href="#overview">Top</a>
-        <a href="#policy">Privacy Policy</a>
-        <a href="#terms">Terms of Service</a>
-        <a href="#contact">Contact</a>
-      </div>
+    <div class="container">
+      &copy; 2026 Scanner: PDF Maker &amp; AI Studio. All rights reserved.
     </div>
   </footer>
 
-  <script>
-    (function () {
-      const root = document.documentElement;
-      const btn = document.getElementById("themeToggle");
-      const label = document.getElementById("themeLabel");
-      const icon = document.getElementById("themeIcon");
-
-      const MOON = '<path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />';
-      const SUN = '<circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />';
-
-      function applyTheme(theme) {
-        if (theme === "dark") {
-          root.setAttribute("data-theme", "dark");
-          label.textContent = "Light";
-          icon.innerHTML = SUN;
-        } else {
-          root.removeAttribute("data-theme");
-          label.textContent = "Dark";
-          icon.innerHTML = MOON;
-        }
-      }
-
-      const saved = localStorage.getItem("scanner_studio_theme");
-      const preferred = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      applyTheme(saved || preferred);
-
-      btn.addEventListener("click", function () {
-        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-        localStorage.setItem("scanner_studio_theme", next);
-        applyTheme(next);
-      });
-    })();
-  </script>
 </body>
 </html>
 ```
